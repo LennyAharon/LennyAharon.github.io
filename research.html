@@ -313,20 +313,35 @@
 		<div class="paper-entry">
 			<div class="left-sub-container" style="width: 46%">
 				<div class="left-blurb" style="padding-top: 0px; padding-right: 30px">
-					<h2>Mighty Mouse: A Pose Foundation Model That Remembers What You Never Labeled</h2>
-					<p class="paper-authors"><b>Lenny Aharon</b>, Kyle Daruwalla, Xun Helen Hou, Masashi Kondo, Masanori Matsuzaki, Keisuke Sehara, Fanny Cazettes, Aurelien Aberlenc, International Brain Laboratory, Liam Paninski, Matthew R. Whiteway. 2026.</p>
-					<p>A pose foundation model trained across independently annotated lab datasets, plus Anchored LoRA, a
-						parameter-efficient fine-tuning method that lets labs adapt the model to their own labels without
-						forgetting the keypoints they never annotated.</p>
+					<h2>Mighty Mouse: A Pose Foundation Model for Head-Fixed Mice That Adapts Without Forgetting</h2>
+					<p class="paper-authors"><b>Lenny Aharon</b>, Xinming Dai, Y. Cheng, H. Li, Yizi Zhang, Tianshu Tan, Aurelien Aberlenc, et al., International Brain Laboratory, Matthew R. Whiteway, Liam Paninski. 2026.</p>
+					<p>A pose model trained on 14 independently annotated head-fixed mouse datasets, harmonized into 42 body
+						parts. Zero-shot, it beats existing pretrained models; with as few as 10 labeled frames, Anchored LoRA
+						adapts it to a new lab without forgetting the keypoints that lab never labeled. The expanded keypoints
+						capture &gt;40 dimensions of movement per session (vs. 6&ndash;8 before) and predict neural activity better.</p>
+					<p class="paper-links">
+						<span class="coming-soon">bioRxiv 2026</span>
+						&nbsp;/&nbsp;
+						<a class="doc-link" href="https://www.biorxiv.org/content/10.64898/2026.12.09.772775v1">Paper</a>
+						&nbsp;/&nbsp;
+						<a class="doc-link" href="#" onclick="toggleBibtex(event, 'mightymouse-bibtex')">bibtex</a>
+					</p>
 					<p class="paper-links">
 						<span class="coming-soon">NeurIPS 2026 Workshop on Foundation Models for the Brain and Body</span>
 						<span class="badge badge-spotlight">Spotlight</span>
 						&nbsp;/&nbsp;
-						<a class="doc-link" href="https://openreview.net/forum?id=pQLQ1jYdl4">Paper</a>
+						<a class="doc-link" href="https://openreview.net/forum?id=pQLQ1jYdl4">Workshop paper</a>
 						&nbsp;/&nbsp;
-						<a class="doc-link" href="#" onclick="toggleBibtex(event, 'mightymouse-bibtex')">bibtex</a>
+						<a class="doc-link" href="#" onclick="toggleBibtex(event, 'mightymouse-ws-bibtex')">bibtex</a>
 					</p>
-					<pre id="mightymouse-bibtex" class="bibtex-block">@inproceedings{aharon2026mightymouse,
+					<pre id="mightymouse-bibtex" class="bibtex-block">@article{aharon2026mightymouse,
+  title={Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting},
+  author={Aharon, L. and Dai, X. and Cheng, Y. and Li, H. and Zhang, Y. and Tan, T. and Aberlenc, A. and Aharon, L. and Akella, S. and Bennett, C. and Cavelli, M. and Cazettes, F. and Cross, K. and Daruwalla, K. and Gallo, D. and Garcia, A. and Gonzalez, J. and Grier, H. and Guo, J.-Z. and Hantman, A. and Hou, X. H. and Izkovsky, S. and Kaufman, M. and Kondo, M. and Matsuzaki, M. and Romani, T. and Salimian, S. and Sehara, K. and Serantes, D. and Tyssowski, K. and {International Brain Laboratory} and Whiteway, M. R. and Paninski, L.},
+  journal={bioRxiv},
+  doi={10.64898/2026.12.09.772775},
+  year={2026}
+}</pre>
+					<pre id="mightymouse-ws-bibtex" class="bibtex-block">@inproceedings{aharon2026mightymousews,
   title={Mighty Mouse: A Pose Foundation Model That Remembers What You Never Labeled},
   author={Aharon, Lenny and Daruwalla, Kyle and Hou, Xun Helen and Kondo, Masashi and Matsuzaki, Masanori and Sehara, Keisuke and Cazettes, Fanny and Aberlenc, Aurelien and International Brain Laboratory and Paninski, Liam and Whiteway, Matthew R},
   booktitle={NeurIPS 2026 Workshop on Foundation Models for the Brain and Body},
@@ -398,7 +413,7 @@
 			<div class="left-sub-container" style="width: 46%">
 				<div class="left-blurb" style="padding-top: 0px; padding-right: 30px">
 					<h2>Sparse-View Interpretable 3D Animal Behavior Representations for Neural Encoding and Decoding</h2>
-					<p class="paper-authors">Xinming Dai, Qihang Jin, Tianshu Tan, Baiyuan Chen, Hanrui Lyu, <b>Lenny Aharon</b>, Matthew R. Whiteway, Liam Paninski, Yizi Zhang. 2026.</p>
+					<p class="paper-authors">Xinming Dai, Qihang Jin, Jiaying Zhang, Tianshu Tan, Baiyuan Chen, Hanrui Lyu, <b>Lenny Aharon</b>, Kyle Daruwalla, Xun Helen Hou, Matthew R. Whiteway, Liam Paninski, Yizi Zhang. 2026.</p>
 					<p class="paper-links">
 						<span class="coming-soon">ICLR 2027 (under review)</span>
 						&nbsp;/&nbsp;
@@ -503,7 +518,24 @@
 
 		<div class="cv-section list-section">
 			<div class="left-blurb">
+				<h2>Clinical &amp; Applied AI Publications</h2>
+				<p><i>Understanding LUng Cancer risk factors and their Impact Assessment (LUCIA): protocol for multicentre observational cohort study.</i>
+					J.E. Idoyaga-Uribarrena, &hellip;, E. Arana-Arri, and the LUCIA Study Group (incl. <b>Lenny Aharon</b>).
+					<b>BMJ Open</b> 16(5), e116423, 2026.
+					&nbsp;<a class="doc-link" href="https://doi.org/10.1136/bmjopen-2026-116423">Paper</a></p>
+				<p><i>Identification of advanced fibrosis in MASLD through breath fingerprinting: clinical trial results.</i>
+					O.S. Tavor, O.M. Albeck, I. Marom, O. Meroz, G. Feinberg, <b>Lenny Aharon</b>, R. Safadi.
+					<b>Journal of Hepatology</b> 84, S614 (WED-191), 2026.</p>
+			</div>
+		</div>
+
+		<div class="cv-break-section"></div>
+
+		<div class="cv-section list-section">
+			<div class="left-blurb">
 				<h2>Presentations</h2>
+				<p><b>NeurIPS 2026</b> &mdash; Oral Talk: <i>BEAST3D: Animal Behavioral Analysis and Neural Encoding from Multi-View Video via Gaussian Splatting</i></p>
+				<p><b>NeurIPS 2026, Foundation Models for the Brain and Body Workshop</b> &mdash; Spotlight Talk: <i>Mighty Mouse: A Pose Foundation Model That Remembers What You Never Labeled</i></p>
 				<p><b>Cosyne 2026</b> &mdash; Poster: <i>An Uncertainty-Aware Framework for Data-Efficient Multi-View Animal Pose Estimation</i></p>
 				<p><b>AAAI 2026, Neuro for AI &amp; AI for Neuro Workshop</b> &mdash; Spotlight Talk &amp; Poster: <i>An Uncertainty-Aware Framework for Data-Efficient Multi-View Animal Pose Estimation</i></p>
 				<p><a class="doc-link" href="https://stats-workshop.github.io"><b>Statistics and Data Science Workshop</b></a> &mdash; Poster: <i>Lightning Pose 3D: An Uncertainty-Aware Framework for Data-Efficient Multi-View Animal Pose Estimation</i></p>
@@ -516,7 +548,7 @@
 		<div class="cv-section list-section">
 			<div class="left-blurb">
 				<h2>Invited Talks &amp; Workshops</h2>
-				<p><b>NeurIPS 2026 Workshop on Foundation Models for the Brain and Body</b> (upcoming) &mdash; <i>Lightning Pose: Software for 2D and 3D Animal Pose Estimation</i></p>
+				<p><b>NeurIPS 2026 Workshop on Foundation Models for the Brain and Body</b> (Dec 2026) &mdash; <i>Lightning Pose: Software for 2D and 3D Animal Pose Estimation</i></p>
 				<p><b>The Jackson Laboratory</b>, Short Course on Machine Learning for Automated Quantification of Behavior (2026) &mdash; <i>Lightning Pose 3D: A Guided Tour through Multi-View Animal Pose Estimation</i></p>
 				<p><b><a class="doc-link" href="https://www.internationalbrainlab.com/">International Brain Laboratory</a></b> (2026) &mdash; <i>Mighty Mouse: A Pose Foundation Model That Remembers What You Never Labeled</i></p>
 				<p><b><a class="doc-link" href="https://compneuro.washington.edu/conectome-2026/">CoNectome</a>, University of Washington</b> (May 2026) &mdash; <i>Lightning Pose 3D: A Guided Tour through Multi-View Animal Pose Estimation</i>. Held with the <a class="doc-link" href="https://alleninstitute.org/">Allen Institute</a>.</p>
